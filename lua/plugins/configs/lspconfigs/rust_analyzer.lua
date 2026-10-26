@@ -11,6 +11,7 @@ return {
                 buildScripts = {
                     enable = true,
                 },
+                features = "all"
             },
             files = {
                 excludeDirs = { "target", ".git" },
@@ -21,7 +22,10 @@ return {
                 },
                 prefix = "self",
             },
-            checkOnSave = false,
+            checkOnSave = true,
+            check = {
+                workspace = false,
+            },
             cacheOnDisk = true,
             lruCapacity = 65535,
             procMacro = {

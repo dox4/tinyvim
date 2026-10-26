@@ -15,6 +15,7 @@ require("conform").setup({
         typescriptreact = { "prettier" },
         xml = { "xmlformatter" },
         html = { "prettier" },
+        rust = { "rustfmt" },
         yaml = { "yamlfmt" },
         python = function(_)
             -- 定位 pyproject.toml

@@ -97,9 +97,12 @@ return {
             {
                 name = "go run . (with auto-restart)",
                 desc = "Run with auto-restart on file changes",
-                builder = function()
+                params = {
+                    path = { type = "string", desc = "path to main.go or workspace" },
+                },
+                builder = function(params)
                     return {
-                        cmd = { "go", "run", "." },
+                        cmd = { "go", "run", params.path },
                         cwd = cwd,
                         components = {
                             "default",

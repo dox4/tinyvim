@@ -94,6 +94,7 @@ local plugins = {
         opts = {
             fast_wrap = {},
             disable_filetype = { "TelescopePrompt", "vim" },
+            check_ts = false
         },
     },
     {
@@ -400,9 +401,9 @@ local plugins = {
                 provider_options = {
                     openai_compatible = {
                         name = "Ark",
-                        api_key = "ARK_API_KEY",
-                        end_point = "https://ark.cn-beijing.volces.com/api/v3/chat/completions",
-                        model = "deepseek-v4-flash-260425",
+                        api_key = "NVIM_ARK_API_KEY_CODING_PLAN",
+                        end_point = "https://ark.cn-beijing.volces.com/api/coding/v3/chat/completions",
+                        model = "ark-code-latest",
                         stream = true,
                         optional = {
                             max_tokens = 128,
@@ -528,18 +529,5 @@ local plugins = {
         end,
     },
 }
-
-if require("inneroptions").enable_inner_options() then
-    table.insert(
-        plugins, -- condeverse
-        {
-            require("inneroptions").get_inner_plugin_url(),
-            event = "InsertEnter",
-            config = function()
-                require("trae").setup({})
-            end,
-        }
-    )
-end
 
 require("lazy").setup(plugins, require("plugins.configs.lazy"))
