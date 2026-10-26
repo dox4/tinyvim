@@ -94,7 +94,7 @@ local plugins = {
         opts = {
             fast_wrap = {},
             disable_filetype = { "TelescopePrompt", "vim" },
-            check_ts = false
+            check_ts = false,
         },
     },
     {
@@ -409,9 +409,8 @@ local plugins = {
                             max_tokens = 128,
                             top_p = 0.9,
                             thinking = {
-                                type = "disabled"
-                            }
-
+                                type = "disabled",
+                            },
                         },
                     },
                 },

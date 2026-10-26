@@ -11,7 +11,7 @@ return {
                 buildScripts = {
                     enable = true,
                 },
-                features = "all"
+                features = "all",
             },
             files = {
                 excludeDirs = { "target", ".git" },

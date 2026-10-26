@@ -10,7 +10,7 @@ opt.laststatus = 3 -- global statusline
 opt.autowrite = true
 
 opt.colorcolumn = "120" -- set ruler
-opt.mouse = "a" -- disable mouse
+opt.mouse = "a" -- enable mouse
 opt.relativenumber = false -- disable relativenumber
 opt.tabstop = 4 -- number of spaces tabs count for
 opt.shiftwidth = 4

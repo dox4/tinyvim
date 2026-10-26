@@ -1,5 +1,4 @@
 lua/chadrc.lua
 lazy-lock.json
 .omc
-.gitignore
-
+.oh-my-code
