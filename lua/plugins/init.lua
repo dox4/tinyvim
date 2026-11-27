@@ -170,8 +170,9 @@ local plugins = {
         "lukas-reineke/indent-blankline.nvim",
         event = { "BufReadPre", "BufNewFile" },
         opts = {
-            indent = { char = "│", highlight = "IblChar" },
-            scope = { char = "│", highlight = "IblScopeChar" },
+            -- highlight 用 ibl 默认值：indent -> IblIndent, scope -> IblScope
+            indent = { char = "│" },
+            scope = { char = "│" },
         },
         config = function(_, opts)
             dofile(vim.g.base46_cache .. "blankline")
