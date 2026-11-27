@@ -427,6 +427,10 @@ local plugins = {
                 "NvimTreeNormal", -- NvimTree lost focus
                 "NvimTreeNormalNC", -- NvimTree focus
             },
+            exclude_groups = {
+                "CursorLine",
+                "CursorLineNr",
+            },
         },
     },
     {
@@ -526,6 +530,16 @@ local plugins = {
                 live_update = true, -- 实时预览替换结果（核心功能，必开）
                 is_insert_mode = true, -- 打开面板后默认进入插入模式，直接输入搜索内容
             })
+        end,
+    },
+    {
+        "chrisgrieser/nvim-origami",
+        event = "VeryLazy",
+        opts = {}, -- required even when using default config
+        -- recommended: disable vim's auto-folding
+        init = function()
+            vim.opt.foldlevel = 99
+            vim.opt.foldlevelstart = 99
         end,
     },
 }
